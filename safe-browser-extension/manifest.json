@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Safe Browser",
+  "version": "1.0",
+  "description": "Blocks adult/pornographic sites and ads, reports attempts to your API",
+  "permissions": [
+    "webRequest",
+    "declarativeNetRequest",
+    "declarativeNetRequestWithHostAccess",
+    "storage"
+  ],
+  "host_permissions": ["<all_urls>", "http://localhost:5000/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Safe Browser – view blocked attempts"
+  }
+}
